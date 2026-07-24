@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --brand-red: #D62828;
+  }
+}
+
+.bg-kdkmp-red {
+  background-color: #D62828;
+}
+
+.text-kdkmp-red {
+  color: #D62828;
+}
+
+.border-kdkmp-red {
+  border-color: #D62828;
+}

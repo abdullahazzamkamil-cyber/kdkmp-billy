@@ -1,0 +1,6 @@
+{
+  "name": "KDKMP Sukamaju",
+  "description": "Microsite Resmi Koperasi Desa/Kelurahan Merah Putih Sukamaju, Kecamatan Baregbeg, Kabupaten Ciamis",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
